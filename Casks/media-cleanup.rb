@@ -1,6 +1,6 @@
 cask "media-cleanup" do
-  version "1.2.0"
-  sha256 "4cb6f47b6a7167daba81322cd41e433d9c365a8eeb439bdefb4ba5ba59f25fc7"
+  version "1.2.1"
+  sha256 "8f1ee2af4d70a78b25e39020f3314475e0ecc7d66a7f8e372286003728b9eda7"
 
   url "https://github.com/mrkivan/media-cleanup/releases/download/v#{version}/MediaCleanup-#{version}.zip"
   name "Media Cleanup"
